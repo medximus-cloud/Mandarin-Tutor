@@ -1,0 +1,7 @@
+{
+  "name": "Mandarin AI Tutor",
+  "description": "A real-time voice-to-voice Mandarin language learning companion using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
